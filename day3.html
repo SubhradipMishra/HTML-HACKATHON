@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DEFENCE - HTML Notes Day 3</title>
+</head>
+<body>
+  <!-- Navbar / Header -->
+  <nav>
+    <a href="index.html"><b>DEFENCE</b></a> |
+    <a href="index.html">Home</a> |
+    <a href="tutorials.html">Tutorials</a> |
+    <a href="notes.html">Notes</a> |
+    <a href="about.html">About Us</a> |
+     <a href="hackathon.html">Hackathon</a> |
+    <!-- <a href="https://github.com/" target="_blank">GitHub</a> | -->
+    <a href="contact.html">Contact Us</a>
+  </nav>
+  <hr>
+
+  <center>
+    <h1>HTML Notes - Day 3</h1>
+    <h2>File Paths, Boilerplate, & Semantic Containers</h2>
+  </center>
+
+  <h3>1. File Path System</h3>
+  <p>The most fundamental truth is this: <b>A website is not one single file.</b> It's a collection of HTML, CSS, JavaScript, images, and more, organized into folders.</p>
+
+  <h4>A) Relative Paths</h4>
+  <p>Relative paths describe the location of a file relative to the current file.</p>
+  <img src="images/htmlcod.png" alt="HTML Folder Structure" width="500">
+
+  <p>Example - Linking to a file in the same folder:</p>
+  <pre>&lt;a href="about.html"&gt;About Us&lt;/a&gt;</pre>
+
+  <p>Example - Linking to a file in a sub-folder:</p>
+  <pre>&lt;img src="images/logo.png" alt="Logo"&gt;</pre>
+
+  <p>Example - Linking to a file in a parent folder:</p>
+  <pre>&lt;img src="../images/logo.png" alt="Logo"&gt;</pre>
+
+  <h4>B) Absolute Paths</h4>
+  <p>Absolute paths provide the full URL to a resource:</p>
+  <pre>&lt;a href="https://www.google.com"&gt;Google&lt;/a&gt;
+&lt;img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Html5_logo_and_wordmark.svg" alt="HTML5 Logo"&gt;</pre>
+
+  <h3>2. HTML Boilerplate</h3>
+  <p>The HTML boilerplate provides essential instructions to the browser. It sets up:</p>
+  <ul>
+    <li>The HTML version (HTML5)</li>
+    <li>Character encoding (UTF-8)</li>
+    <li>Viewport settings for responsive design</li>
+    <li>Document title</li>
+  </ul>
+  <pre>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title>Document&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+
+  <h3>3. Semantic Containers: &lt;div&gt; and &lt;span&gt;</h3>
+  <p>&lt;div&gt; is a generic block-level container. &lt;span&gt; is an inline container, useful for styling text inside a paragraph.</p>
+  <pre>&lt;div&gt;
+  &lt;img src="avatar.png"&gt;
+  &lt;h2>Arjun Kumar&lt;/h2&gt;
+  &lt;p>Loves to code and teach HTML.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;p>This is very &lt;span&gt;important&lt;/span&gt; information.&lt;/p&gt;</pre>
+
+  <h3>4. IDs and Classes</h3>
+  <p>Use <b>id</b> for unique elements and <b>class</b> for reusable groups:</p>
+  <pre>&lt;div id="main-header"&gt;Header&lt;/div&gt;
+&lt;div id="featured-profile" class="profile-card"&gt;Special Card&lt;/div&gt;
+&lt;div class="profile-card"&gt;Standard Card&lt;/div&gt;</pre>
+
+  <h3>5. Semantic Tags</h3>
+  <ul>
+    <li>&lt;header&gt;: Top section, usually contains logo & navigation</li>
+    <li>&lt;footer&gt;: Bottom section, contains copyright & contacts</li>
+    <li>&lt;main&gt;: The main content of the page (only one per page)</li>
+  </ul>
+
+  <h3>6. Why Boilerplate Matters</h3>
+  <ul>
+    <li>Consistent rendering (avoids quirks mode)</li>
+    <li>Proper character encoding (prevents broken symbols)</li>
+    <li>Responsive design on all devices</li>
+    <li>Better SEO and accessibility</li>
+  </ul>
+
+  <img src="images/code.svg" alt="HTML Code Illustration" width="500">
+
+  <h3>7. Practice Questions</h3>
+  <ol>
+    <li>Create a webpage with a header, main content, and footer using semantic tags.</li>
+    <li>Add a relative image path and an absolute image path on the same page.</li>
+    <li>Create two divs with the same class but different IDs and describe when to use ID vs class.</li>
+    <li>Highlight a word in a paragraph using the &lt;span&gt; tag.</li>
+  </ol>
+
+  <!-- Footer -->
+  <hr>
+   <footer>
+    <table width="100%">
+      <tr>
+        <td>
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="tutorials.html">Tutorials</a></li>
+            <li><a href="notes.html">Notes</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="https://github.com/" target="_blank">GitHub</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </td>
+        <td>
+          <h3>Contact & Address</h3>
+          <p>
+            DEFENCE Learning Center <br>
+            123 Web Street, Code City <br>
+            India - 700001 <br>
+          </p>
+          <p>
+            <b>Email:</b> support@defence.com <br>
+            <b>Phone:</b> +91 98765 43210
+          </p>
+        </td>
+        <td>
+            <h3>Tutorials</h3>
+            <ul>
+            <li><a href="https://www.youtube.com/watch?v=y3OOaXrFy-Q&list=PLQEaRBV9gAFu4ovJ41PywklqI7IyXwr01">C++ Tutorials</a></li>
+            <li><a href="https://www.youtube.com/watch?v=AK0hu0Zxua4&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT">System Design Tutorials</a></li>
+            <li><a href="https://www.youtube.com/watch?v=iw1Xf_33YM0&list=PLQEaRBV9gAFujcBWJhBT2XXsuMlIfETBy">OOPS Tutorials</a></li>
+            <li><a href="https://www.youtube.com/watch?v=WOyZid8OkkI&list=PLd7PleJR_EFfRYiLdagOsv4FczMl1Cxt_">GEN AI Tutorials</a></li>
+            <li> <a href="https://www.youtube.com/watch?v=moZNKL37w-s&list=PLQEaRBV9gAFsj0vi1VtpwqSeEfoIG_KSv">DSA Tutorials</a></li>
+          </ul>
+        </td>
+      </tr>
+    </table>
+    <center><p>&copy; 2025 DEFENCE | DEFENCE TEAM</p></center>
+  </footer>
+</body>
+</html>

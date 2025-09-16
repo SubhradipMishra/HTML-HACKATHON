@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>DEFENCE - HTML Notes Day 1</title>
+</head>
+<body>
+  <!-- Navbar -->
+ <nav>
+  <a href="index.html"><b>DEFENCE</b></a> |
+  <a href="index.html">Home</a> |
+  <a href="tutorials.html">Tutorials</a> |
+  <a href="notes.html">Notes</a> |
+  <a href="about.html">About Us</a> |
+   <a href="hackathon.html">Hackathon</a> |
+  <!-- <a href="https://github.com/" target="_blank">GitHub</a> | -->
+  <a href="contact.html">Contact Us</a>
+</nav>
+  <hr>
+
+  <center>
+    <h1>HTML Notes - Day 1</h1>
+    <h2>Basics of HTML</h2>
+  </center>
+
+  <p>HTML stands for <b>HyperText Markup Language</b>. It is the standard language used to create and structure the content of a webpage.</p>
+  <p><b>HyperText:</b> Ability to create links connecting web pages, making the web a connected "web" of information.</p>
+  <p><b>Markup Language:</b> You use "tags" to surround content, giving it meaning and structure.</p>
+  <p>First Website: <a href="https://info.cern.ch/hypertext/WWW/TheProject.html" target="_blank">https://info.cern.ch/hypertext/WWW/TheProject.html</a></p>
+
+  <h3>Install Required Software</h3>
+  <ol>
+    <li>Install <a href="https://code.visualstudio.com/" target="_blank">Visual Studio Code</a></li>
+    <li>Install VS Code Extensions:
+      <ul>
+        <li>Live Preview</li>
+        <li>Prettier</li>
+        <li>Live Server</li>
+      </ul>
+    </li>
+  </ol>
+
+  <h3>1. Headings (h1 to h6)</h3>
+  <p><b>Description:</b> Headings define titles and subtitles. <code>&lt;h1&gt;</code> is the most important, and <code>&lt;h6&gt;</code> is the least.</p>
+  <p>Code:</p>
+  <pre><code>
+&lt;h1&gt;Heading 1&lt;/h1&gt;
+&lt;h2&gt;Heading 2&lt;/h2&gt;
+&lt;h3&gt;Heading 3&lt;/h3&gt;
+&lt;h4&gt;Heading 4&lt;/h4&gt;
+&lt;h5&gt;Heading 5&lt;/h5&gt;
+&lt;h6&gt;Heading 6&lt;/h6&gt;
+  </code></pre>
+  <p>Output:</p>
+  <img src="images/day1-heading.png" alt="Heading Output" width="300">
+
+  <h3>2. Paragraphs (p)</h3>
+  <p><b>Description:</b> Paragraphs group sentences together. Use multiple <code>&lt;p&gt;</code> tags for separate paragraphs instead of <code>&lt;br&gt;</code>.</p>
+  <p>Code:</p>
+  <pre><code>
+&lt;p&gt;This is the first paragraph.&lt;/p&gt;
+&lt;p&gt;This is the second paragraph.&lt;/p&gt;
+  </code></pre>
+  <p>Output:</p>
+  <img src="images/day1-paragraph.png" alt="Paragraph Output" width="300">
+
+  <h3>3. Horizontal Rule (hr)</h3>
+  <p><b>Description:</b> <code>&lt;hr&gt;</code> creates a horizontal line to separate content or indicate a thematic break.</p>
+  <p>Code:</p>
+  <pre><code>
+&lt;p&gt;Topic 1&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;Topic 2&lt;/p&gt;
+  </code></pre>
+  <p>Output:</p>
+  <img src="images/day1-hr.png" alt="Horizontal Rule Output" width="300">
+
+  <h3>4. Line Break (br)</h3>
+  <p><b>Description:</b> <code>&lt;br&gt;</code> forces text to a new line inside a paragraph or block.</p>
+  <p>Code:</p>
+  <pre><code>
+&lt;p&gt;221B Baker Street&lt;br&gt;
+London, England&lt;/p&gt;
+  </code></pre>
+  <p>Output:</p>
+  <img src="images/day1-br.png" alt="Line Break Output" width="300">
+
+  <h3>5. Lists (ul, ol, li)</h3>
+  <p><b>Description:</b> Lists can be ordered (<code>&lt;ol&gt;</code>) or unordered (<code>&lt;ul&gt;</code>). <code>&lt;li&gt;</code> defines each item. Nested lists are allowed.</p>
+  <p>Code:</p>
+  <pre><code>
+&lt;ul&gt;
+  &lt;li&gt;Tea Bag&lt;/li&gt;
+  &lt;li&gt;Water&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;ol&gt;
+  &lt;li&gt;Boil water&lt;/li&gt;
+  &lt;li&gt;Add tea, sugar &amp; milk&lt;/li&gt;
+&lt;/ol&gt;
+  </code></pre>
+  <p>Output:</p>
+  <img src="images/day1-list.png" alt="List Output" width="300">
+
+  <h3>6. Anchor Tag (a)</h3>
+  <p><b>Description:</b> Creates a clickable link. Use the <code>href</code> attribute for the destination, and <code>target="_blank"</code> to open in a new tab.</p>
+  <p>Code:</p>
+  <pre><code>
+&lt;a href="https://www.coderarmy.in/"&gt;Visit Coder Army&lt;/a&gt;
+  </code></pre>
+  <p>Output:</p>
+  <video width="320" height="240" controls autoplay muted loop>
+    <source src="images/day1-anchortag.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+
+  <h3>7. Image Tag (img)</h3>
+  <p><b>Description:</b> Displays an image. Required attributes: <code>src</code> (image path) and <code>alt</code> (description for accessibility).</p>
+  <p>Code:</p>
+  <pre><code>
+&lt;img src="images/day1-dog.jpg" height="300" width="300" alt="Dog Photo"&gt;
+  </code></pre>
+  <p>Output:</p>
+  <img src="images/day1-dog.jpg" alt="Dog Photo Output" width="300">
+
+  <hr>
+
+  <h2>Practice Questions</h2>
+  
+  <h3>Question 1: Headings</h3>
+  <p><b>Task:</b> Create a webpage structure for a blog post with the following hierarchy:</p>
+  <ul>
+    <li>Main title: "My First Blog Post"</li>
+    <li>Section 1: "Introduction"</li>
+    <li>Subsection: "About Me"</li>
+    <li>Section 2: "My Learning Journey"</li>
+    <li>Subsection: "HTML Basics"</li>
+    <li>Sub-subsection: "Tags and Elements"</li>
+  </ul>
+  <p>Use appropriate heading tags (h1-h6) to show the hierarchy.</p>
+
+  <h3>Question 2: Lists</h3>
+  <p><b>Task:</b> Create two lists:</p>
+  <ol>
+    <li><b>Unordered list</b> of your 5 favorite programming languages</li>
+    <li><b>Ordered list</b> of steps to make a sandwich:
+      <ul>
+        <li>Take two slices of bread</li>
+        <li>Apply butter on one slice</li>
+        <li>Add your favorite filling</li>
+        <li>Cover with the second slice</li>
+        <li>Cut diagonally and serve</li>
+      </ul>
+    </li>
+  </ol>
+
+  <h3>Question 3: Links and Images</h3>
+  <p><b>Task:</b> Create a simple webpage about your favorite movie that includes:</p>
+  <ul>
+    <li>Movie title as h1</li>
+    <li>A paragraph describing the movie</li>
+    <li>An image of the movie poster (use any online image URL)</li>
+    <li>A link to the movie's IMDB page that opens in a new tab</li>
+    <li>A link to the movie's trailer on YouTube</li>
+  </ul>
+
+  <h3>Question 4: Mixed Content</h3>
+  <p><b>Task:</b> Create a recipe page that includes:</p>
+  <ul>
+    <li>Recipe name as main heading</li>
+    <li>A short description paragraph</li>
+    <li>An unordered list of ingredients</li>
+    <li>An ordered list of cooking steps</li>
+    <li>Use &lt;br&gt; tags for addresses in contact information</li>
+    <li>Use &lt;hr&gt; to separate different sections</li>
+  </ul>
+
+  <h3>Question 5: Fix the Errors</h3>
+  <p><b>Task:</b> Find and fix the errors in this HTML code:</p>
+  <pre><code>
+&lt;h1&gt;Welcome to my website
+&lt;p&gt;This is a paragraph without closing tag
+&lt;ul&gt;
+  &lt;li&gt;Item 1
+  &lt;li&gt;Item 2&lt;/li&gt;
+&lt;/ul&gt;
+&lt;img src="photo.jpg"&gt;
+&lt;a href="https://google.com"&gt;Google
+  </code></pre>
+
+ 
+  
+  
+  
+ 
+
+  <!-- Footer -->
+  <hr>
+  <footer>
+    <table width="100%">
+      <tr>
+        <td>
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="tutorials.html">Tutorials</a></li>
+            <li><a href="notes.html">Notes</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="https://github.com/" target="_blank">GitHub</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </td>
+        <td>
+          <h3>Contact & Address</h3>
+          <p>
+            DEFENCE Learning Center <br>
+            123 Web Street, Code City <br>
+            India - 700001 <br>
+          </p>
+          <p>
+            <b>Email:</b> support@defence.com <br>
+            <b>Phone:</b> +91 98765 43210
+          </p>
+        </td>
+        <td>
+            <h3>Tutorials</h3>
+            <ul>
+            <li><a href="https://www.youtube.com/watch?v=y3OOaXrFy-Q&list=PLQEaRBV9gAFu4ovJ41PywklqI7IyXwr01">C++ Tutorials</a></li>
+            <li><a href="https://www.youtube.com/watch?v=AK0hu0Zxua4&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT">System Design Tutorials</a></li>
+            <li><a href="https://www.youtube.com/watch?v=iw1Xf_33YM0&list=PLQEaRBV9gAFujcBWJhBT2XXsuMlIfETBy">OOPS Tutorials</a></li>
+            <li><a href="https://www.youtube.com/watch?v=WOyZid8OkkI&list=PLd7PleJR_EFfRYiLdagOsv4FczMl1Cxt_">GEN AI Tutorials</a></li>
+            <li> <a href="https://www.youtube.com/watch?v=moZNKL37w-s&list=PLQEaRBV9gAFsj0vi1VtpwqSeEfoIG_KSv">DSA Tutorials</a></li>
+          </ul>
+        </td>
+      </tr>
+    </table>
+    <center><p>&copy; 2025 DEFENCE | DEFENCE TEAM</p></center>
+  </footer>
+</body>
+</html>

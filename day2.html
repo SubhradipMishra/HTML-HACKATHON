@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>DEFENCE - HTML Notes Day 2</title>
+</head>
+<body>
+ <nav>
+  <a href="index.html"><b>DEFENCE</b></a> |
+  <a href="index.html">Home</a> |
+  <a href="tutorials.html">Tutorials</a> |
+  <a href="notes.html">Notes</a> |
+  <a href="about.html">About Us</a> |
+   <a href="hackathon.html">Hackathon</a> |
+  <a href="contact.html">Contact Us</a>
+</nav>
+  <hr>
+
+  <center>
+    <h1>HTML Notes - Day 2</h1>
+    <h2>Nested Lists & Tables</h2>
+  </center>
+
+  <!-- Nested Lists Section -->
+  <h3>1. Nested Lists</h3>
+  <p><b>Description:</b> A nested list is a list within a list. It is useful for showing hierarchical or structured information.</p>
+  <p>Code:</p>
+  <pre><code>
+&lt;ul&gt;
+  &lt;li&gt;Fruits
+    &lt;ul&gt;
+      &lt;li&gt;Apple&lt;/li&gt;
+      &lt;li&gt;Banana&lt;/li&gt;
+      &lt;li&gt;Citrus
+        &lt;ul&gt;
+          &lt;li&gt;Orange&lt;/li&gt;
+          &lt;li&gt;Lemon&lt;/li&gt;
+        &lt;/ul&gt;
+      &lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+  &lt;li&gt;Vegetables
+    &lt;ul&gt;
+      &lt;li&gt;Carrot&lt;/li&gt;
+      &lt;li&gt;Broccoli&lt;/li&gt;
+      &lt;li&gt;Leafy
+        &lt;ul&gt;
+          &lt;li&gt;Spinach&lt;/li&gt;
+          &lt;li&gt;Lettuce&lt;/li&gt;
+        &lt;/ul&gt;
+      &lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+&lt;/ul&gt;
+  </code></pre>
+  <p>Output:</p>
+  <img src="images/day2-nestedlist.png" alt="Nested List Output" width="300">
+
+  <h3>2. Ordered List</h3>
+  <p><b>Description:</b> An ordered list shows items in a numbered sequence. Useful for step-by-step instructions.</p>
+  <p>Code:</p>
+  <pre><code>
+&lt;ol&gt;
+  &lt;li&gt;Wake up&lt;/li&gt;
+  &lt;li&gt;Brush teeth&lt;/li&gt;
+  &lt;li&gt;Have breakfast&lt;/li&gt;
+  &lt;li&gt;Go to work&lt;/li&gt;
+&lt;/ol&gt;
+  </code></pre>
+  <p>Output:</p>
+  <img src="images/day2-orderlist.png" alt="Ordered List Output" width="300">
+
+  <h3>3. Mixed Lists (Ordered inside Unordered)</h3>
+  <p><b>Description:</b> You can mix list types for better structure. For example, an unordered list with nested ordered steps.</p>
+  <p>Code:</p>
+  <pre><code>
+&lt;ul&gt;
+  &lt;li&gt;Morning Routine
+    &lt;ol&gt;
+      &lt;li&gt;Wake up&lt;/li&gt;
+      &lt;li&gt;Brush teeth&lt;/li&gt;
+      &lt;li&gt;Have breakfast&lt;/li&gt;
+    &lt;/ol&gt;
+  &lt;/li&gt;
+  &lt;li&gt;Evening Routine
+    &lt;ol&gt;
+      &lt;li&gt;Gym&lt;/li&gt;
+      &lt;li&gt;Dinner&lt;/li&gt;
+      &lt;li&gt;Sleep&lt;/li&gt;
+    &lt;/ol&gt;
+  &lt;/li&gt;
+&lt;/ul&gt;
+  </code></pre>
+  <p>Output:</p>
+  <img src="images/day2-mixedlist.png" alt="Mixed List Output" width="300">
+
+  <!-- Tables Section -->
+  <h3>4. Basic Table</h3>
+  <p><b>Description:</b> Tables are used to display structured data in rows and columns.</p>
+  <p>Code:</p>
+  <pre><code>
+&lt;table border="1"&gt;
+  &lt;tr&gt;
+    &lt;th&gt;Name&lt;/th&gt;
+    &lt;th&gt;Age&lt;/th&gt;
+    &lt;th&gt;City&lt;/th&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;John&lt;/td&gt;
+    &lt;td&gt;25&lt;/td&gt;
+    &lt;td&gt;New York&lt;/td&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;Alice&lt;/td&gt;
+    &lt;td&gt;30&lt;/td&gt;
+    &lt;td&gt;London&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;
+  </code></pre>
+  <p>Output:</p>
+  <img src="images/day2-table.png" alt="Basic Table Output" width="400">
+
+  <h3>5. Table with Colspan</h3>
+  <p><b>Description:</b> Colspan merges multiple columns into one. Useful for headings or grouping columns.</p>
+  <p>Code:</p>
+  <pre><code>
+&lt;table border="1"&gt;
+  &lt;tr&gt;
+    &lt;th colspan="2"&gt;Full Name&lt;/th&gt;
+    &lt;th&gt;Age&lt;/th&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;John&lt;/td&gt;
+    &lt;td&gt;Doe&lt;/td&gt;
+    &lt;td&gt;25&lt;/td&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;Alice&lt;/td&gt;
+    &lt;td&gt;Smith&lt;/td&gt;
+    &lt;td&gt;30&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;
+  </code></pre>
+  <p>Output:</p>
+  <img src="images/day2-colspan.png" alt="Table Colspan Output" width="400">
+
+  <h3>6. Table with Rowspan</h3>
+  <p><b>Description:</b> Rowspan merges multiple rows into one cell. Useful when a value applies to multiple rows.</p>
+  <p>Code:</p>
+  <pre><code>
+&lt;table border="1"&gt;
+  &lt;tr&gt;
+    &lt;th&gt;Name&lt;/th&gt;
+    &lt;th&gt;Subject&lt;/th&gt;
+    &lt;th&gt;Score&lt;/th&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td rowspan="2"&gt;John&lt;/td&gt;
+    &lt;td&gt;Math&lt;/td&gt;
+    &lt;td&gt;90&lt;/td&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;Science&lt;/td&gt;
+    &lt;td&gt;85&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;
+  </code></pre>
+  <p>Output:</p>
+  <img src="images/day2-rowspan.png" alt="Table Rowspan Output" width="400">
+
+  <hr>
+
+  <h2>Practice Questions</h2>
+  
+  <h3>Question 1: Basic Nested Lists</h3>
+  <p><b>Task:</b> Create a nested list showing your educational background:</p>
+  <ul>
+    <li>Primary Education
+      <ul>
+        <li>School Name</li>
+        <li>Years attended</li>
+        <li>Favorite subject</li>
+      </ul>
+    </li>
+    <li>Secondary Education
+      <ul>
+        <li>School/College Name</li>
+        <li>Years attended</li>
+        <li>Stream/Major</li>
+      </ul>
+    </li>
+  </ul>
+
+  <h3>Question 2: Mixed Lists Practice</h3>
+  <p><b>Task:</b> Create a travel guide with the following structure:</p>
+  <ul>
+    <li>Popular Destinations (unordered list)
+      <ul>
+        <li>Paris (with ordered list of top 3 attractions to visit)</li>
+        <li>Tokyo (with ordered list of top 3 attractions to visit)</li>
+        <li>New York (with ordered list of top 3 attractions to visit)</li>
+      </ul>
+    </li>
+  </ul>
+
+  <h3>Question 3: Basic Table</h3>
+  <p><b>Task:</b> Create a table showing your weekly schedule with the following structure:</p>
+  <ul>
+    <li>Columns: Day, Morning Activity, Afternoon Activity, Evening Activity</li>
+    <li>Rows: Include at least 5 days of the week</li>
+    <li>Use proper table headers (&lt;th&gt;) and data cells (&lt;td&gt;)</li>
+    <li>Add border="1" to make the table visible</li>
+  </ul>
+
+  <h3>Question 4: Colspan Practice</h3>
+  <p><b>Task:</b> Create a school report card table:</p>
+  <ul>
+    <li>First row: "Student Report Card" spanning all columns</li>
+    <li>Second row: Subject | Q1 | Q2 | Q3 | Q4 | Final Grade</li>
+    <li>Add at least 4 subjects with sample grades</li>
+    <li>Use colspan for the main heading</li>
+  </ul>
+
+  <h3>Question 5: Rowspan Practice</h3>
+  <p><b>Task:</b> Create a family information table:</p>
+  <ul>
+    <li>Columns: Family Member, Relationship, Age, Occupation</li>
+    <li>Use rowspan to group family members by household</li>
+    <li>Example: "Smith Family" spanning multiple rows for different family members</li>
+  </ul>
+
+  <h3>Question 6: Complex Table Challenge</h3>
+  <p><b>Task:</b> Create a product comparison table that uses both colspan and rowspan:</p>
+  <ul>
+    <li>Compare 3 smartphones</li>
+    <li>Categories: Basic Info (Name, Price), Camera (Front, Rear), Storage (RAM, Internal)</li>
+    <li>Use colspan for category headings</li>
+    <li>Use rowspan where appropriate</li>
+  </ul>
+
+  <h3>Question 7: Fix the Errors</h3>
+  <p><b>Task:</b> Find and fix the errors in this HTML code:</p>
+  <pre><code>
+&lt;table border="1"&gt;
+  &lt;tr&gt;
+    &lt;th colspan="3"&gt;Employee Information
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;Name&lt;/td&gt;
+    &lt;th&gt;Department&lt;/th&gt;
+    &lt;td&gt;Salary&lt;/td&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td rowspan="2"&gt;John Smith
+    &lt;td&gt;IT&lt;/td&gt;
+    &lt;td&gt;50000&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;Item 1
+    &lt;ol&gt;
+      &lt;li&gt;Sub item A
+      &lt;li&gt;Sub item B&lt;/li&gt;
+    &lt;/ol&gt;
+  &lt;/ul&gt;
+  </code></pre>
+
+
+  <!-- Footer -->
+  <hr>
+   <footer>
+    <table width="100%">
+      <tr>
+        <td>
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="tutorials.html">Tutorials</a></li>
+            <li><a href="notes.html">Notes</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="https://github.com/" target="_blank">GitHub</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </td>
+        <td>
+          <h3>Contact & Address</h3>
+          <p>
+            DEFENCE Learning Center <br>
+            123 Web Street, Code City <br>
+            India - 700001 <br>
+          </p>
+          <p>
+            <b>Email:</b> support@defence.com <br>
+            <b>Phone:</b> +91 98765 43210
+          </p>
+        </td>
+        <td>
+            <h3>Tutorials</h3>
+            <ul>
+            <li><a href="https://www.youtube.com/watch?v=y3OOaXrFy-Q&list=PLQEaRBV9gAFu4ovJ41PywklqI7IyXwr01">C++ Tutorials</a></li>
+            <li><a href="https://www.youtube.com/watch?v=AK0hu0Zxua4&list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT">System Design Tutorials</a></li>
+            <li><a href="https://www.youtube.com/watch?v=iw1Xf_33YM0&list=PLQEaRBV9gAFujcBWJhBT2XXsuMlIfETBy">OOPS Tutorials</a></li>
+            <li><a href="https://www.youtube.com/watch?v=WOyZid8OkkI&list=PLd7PleJR_EFfRYiLdagOsv4FczMl1Cxt_">GEN AI Tutorials</a></li>
+            <li> <a href="https://www.youtube.com/watch?v=moZNKL37w-s&list=PLQEaRBV9gAFsj0vi1VtpwqSeEfoIG_KSv">DSA Tutorials</a></li>
+          </ul>
+        </td>
+      </tr>
+    </table>
+    <center><p>&copy; 2025 DEFENCE | DEFENCE TEAM</p></center>
+  </footer>
+</body>
+</html>
